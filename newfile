@@ -1,0 +1,8 @@
+#This is my first file in the git repository
+print("Hello, World!")
+
+#Look towards the bottom right corner to make sure we are using python
+#There are many built in langugaes in this editor, so make sure you're in the right one
+
+print("My name is John Doe.")
+
