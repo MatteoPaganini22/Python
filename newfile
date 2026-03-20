@@ -6,3 +6,20 @@ print("Hello, World!")
 
 print("My name is John Doe.")
 
+#The four most basic math operations
+addition = 2+2
+print(addition)
+
+multiplication = 5*5
+print(multiplication)
+
+subtraction = 10-5
+print(subtraction)
+
+division = 10/2
+print(division)
+
+#Extra print statements to test git
+print("This is a test of git functionality.")
+
+
