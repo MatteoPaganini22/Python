@@ -1,6 +1,9 @@
-#This is my first file in the git repository
+#This is my first file in my new git repository
+#All of this code is written by me
+#This is intended as practice and dificulty will increase incrementally
 print("Hello, World!")
 
+#General stuff:
 #Look towards the bottom right corner to make sure we are using python
 #There are many built in langugaes in this editor, so make sure you're in the right one
 
@@ -108,3 +111,56 @@ def revfunction():
     print("Quarters that had more than 150 in revenue: ", good_quarter)
 
 revfunction()
+
+#Applied functions using a parameter
+def finfunction(company):
+
+    print(company["name"])
+    ebitda_margin = company["ebitda"]/company["revenue"]
+    print("Ebitda margin: ", ebitda_margin)
+    income_margin = company["net_income"]/company["revenue"]
+    print("Income margin: ", income_margin)
+    debt_to_ebitda = company["debt"]/company["ebitda"]
+    print("Debt to ebitda: ", debt_to_ebitda)
+    if debt_to_ebitda > 2:
+        print("Significant Debt/EBITDA")
+    else:
+        print("insignificant Debt/EBITDA")
+
+company = {
+    "name": "Apple",
+    "revenue": 400,
+    "ebitda": 120,
+    "net_income": 95,
+    "debt": 200}
+
+finfunction(company)
+
+#Multiple parameters and multiple functions using returns 
+def calculate_margin(company):
+    return company["ebitda"]/company["revenue"]
+
+def calculate_leverage(company):
+    return company["debt"]/company["ebitda"]
+
+def analyze_company(company):
+    margin = calculate_margin(company)
+    leverage = calculate_leverage(company)
+    print("Margin is: ", margin, "Leverage is: ", leverage)
+
+apple = {
+    "name": "Apple",
+    "revenue": 400,
+    "ebitda": 120,
+    "debt": 200
+}
+
+microsoft = {
+    "name": "Microsoft",
+    "revenue": 250,
+    "ebitda": 100,
+    "debt": 150
+}
+
+analyze_company(apple)
+analyze_company(microsoft)
