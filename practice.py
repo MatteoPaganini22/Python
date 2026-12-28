@@ -164,3 +164,40 @@ microsoft = {
 
 analyze_company(apple)
 analyze_company(microsoft)
+
+#With the same functions, take a list of companies and pass it through a loop
+companies = [
+    {"name": "Apple", "revenue": 400, "ebitda": 120, "debt": 200},
+    {"name": "Microsoft", "revenue": 250, "ebitda": 100, "debt": 150},
+    {"name": "Amazon", "revenue": 500, "ebitda": 80, "debt": 300},
+    {"name": "Google", "revenue": 350, "ebitda": 140, "debt": 100},
+    {"name": "Meta", "revenue": 200, "ebitda": 90, "debt": 50}
+]
+
+for x in companies:
+    print(x["name"])
+    analyze_company(x)
+
+#While loops as debt repayment
+debt = 1000
+count = 0
+while debt >1:
+    if debt > 150:
+        debt -= 150
+        count += 1
+    else:
+        debt -= debt
+        count += 1
+    print("Remaining debt is: ", debt)
+
+print("Debt took ", count, "years to pay off")
+
+#Financial data filtering
+companies = [
+    {"name": "Apple", "revenue": 400, "ebitda": 120, "debt": 200},
+    {"name": "Microsoft", "revenue": 250, "ebitda": 100, "debt": 150},
+    {"name": "Amazon", "revenue": 500, "ebitda": 80, "debt": 300},
+    {"name": "Google", "revenue": 350, "ebitda": 140, "debt": 100},
+    {"name": "Meta", "revenue": 200, "ebitda": 90, "debt": 50}
+]
+
